@@ -1,0 +1,250 @@
+fid,id,nama,jenis,tinggi_m,luas_m2,valid,parts,holes
+1,49,Gedung 2,Kanopi,25.83,2363.41,True,1,1
+2,50,Gedung 3,Tidak diketahui,0.2,77.26,True,1,0
+3,51,Gedung 4,Tidak diketahui,5.13,55.0,True,1,0
+4,52,Kantor Otorita Nusantara,townhall,37.41,3775.28,True,1,0
+5,53,Gedung 6,Hunian,15.98,517.87,True,1,0
+6,54,Gedung 7,Hunian,14.41,518.09,True,1,0
+7,55,Gedung 8,Hunian,14.53,418.75,True,1,0
+8,56,Gedung 9,Hunian,14.49,418.75,True,1,0
+9,57,Gedung 10,Hunian,14.69,418.52,True,1,0
+10,58,Gedung 11,Hunian,14.86,418.7,True,1,0
+11,59,Gedung 12,Hunian,14.27,475.75,True,1,0
+12,60,Gedung 13,Hunian,13.76,475.66,True,1,0
+13,61,Gedung 14,Hunian,14.41,475.54,True,1,0
+14,62,Gedung 15,Hunian,13.93,475.62,True,1,0
+15,63,Gedung 16,Tidak diketahui,5.49,66.6,True,1,0
+16,64,Bank Indonesia,bank,37.26,8243.1,True,1,0
+17,65,Istana Negara,Perkantoran,15.42,11699.87,True,1,0
+18,66,Sentra Masa,Tidak diketahui,7.88,2126.17,True,1,0
+19,67,Swissôtel Nusantara,commercial,43.77,2407.02,True,1,0
+20,68,Plaza Seremoni,Tidak diketahui,10.92,960.67,True,1,0
+21,69,Gedung 22,Tidak diketahui,4.3,170.72,True,1,0
+22,70,Gedung 23,Tidak diketahui,6.98,171.77,True,1,0
+23,71,Gedung 24,Tidak diketahui,14.01,839.47,True,1,0
+24,72,Gedung 25,Hunian,13.95,558.42,True,1,0
+25,73,Gedung 26,Hunian,14.96,467.23,True,1,0
+26,74,Gedung 27,Kanopi,7.31,17.86,True,1,0
+27,75,Gedung 28,Kanopi,4.3,17.91,True,1,0
+28,76,Gedung 29,Hunian,15.05,467.13,True,1,0
+29,77,Gedung 30,Kanopi,7.76,17.88,True,1,0
+30,78,Gedung 31,Hunian,15.0,467.22,True,1,0
+31,79,Gedung 32,Hunian,14.73,467.23,True,1,0
+32,80,Gedung 33,Hunian,14.74,467.33,True,1,0
+33,81,Gedung 34,Hunian,14.7,467.08,True,1,0
+34,82,Gedung 35,Hunian,14.8,467.24,True,1,0
+35,83,Gedung 36,Hunian,14.69,467.22,True,1,0
+36,84,Gedung 37,Kanopi,3.58,17.86,True,1,0
+37,85,Gedung 38,Kanopi,3.58,17.91,True,1,0
+38,86,Gedung 39,Kanopi,3.6,17.88,True,1,0
+39,87,Gedung 40,Kanopi,5.97,17.91,True,1,0
+40,88,Gedung 41,Kanopi,7.77,17.93,True,1,0
+41,89,Gedung 42,Hunian,14.58,467.33,True,1,0
+42,90,Gedung 43,Hunian,14.74,467.21,True,1,0
+43,91,Gedung 44,Hunian,14.03,520.89,True,1,0
+44,92,Gedung 45,Hunian,14.32,520.93,True,1,0
+45,93,Gedung 46,Hunian,14.43,520.82,True,1,0
+46,94,Gedung 47,Hunian,14.84,520.68,True,1,0
+47,95,Gedung 48,Hunian,14.35,520.69,True,1,0
+48,96,Gedung 49,Hunian,14.48,520.72,True,1,0
+49,97,Gedung 50,Hunian,15.21,520.69,True,1,0
+50,98,Gedung 51,service,4.43,131.92,True,1,0
+51,99,Gedung 52,Tidak diketahui,9.8,635.74,True,1,0
+52,100,Gedung 53,Tidak diketahui,9.82,636.28,True,1,0
+53,101,Gedung 54,Tidak diketahui,5.56,45.46,True,1,0
+54,102,Gedung 55,Tidak diketahui,42.13,11.0,True,1,0
+55,103,Gedung 56,Tidak diketahui,6.22,90.94,True,1,0
+56,104,Gedung 57,commercial,43.83,1465.09,True,1,0
+57,105,Gedung 58,Tidak diketahui,9.0,371.48,True,1,0
+58,106,Tower C,Hunian,49.91,1024.35,True,1,0
+59,107,Tower D,Hunian,49.82,1024.28,True,1,0
+60,108,Tower A,Hunian,50.09,1024.19,True,1,0
+61,109,Gedung 62,Tidak diketahui,7.87,950.43,True,1,0
+62,110,Tower B,Hunian,50.08,1024.57,True,1,0
+63,111,Gedung 64,Tidak diketahui,5.08,346.95,True,1,0
+64,112,Gedung 65,Tidak diketahui,8.04,217.35,True,1,0
+65,113,Gedung 66,Tidak diketahui,4.38,98.92,True,1,0
+66,114,Gedung 67,Tidak diketahui,4.19,177.18,True,1,0
+67,115,Gedung 68,Tidak diketahui,5.31,166.26,True,1,0
+68,116,Gedung 69,Tidak diketahui,5.28,143.14,True,1,0
+69,117,Gedung 70,commercial,25.18,1443.66,True,1,0
+70,118,Gedung 71,commercial,19.41,1246.24,True,1,0
+71,119,Kampung Kecil,restaurant,11.5,425.35,True,1,0
+72,120,Gedung 73,Tidak diketahui,4.73,95.75,True,1,0
+73,121,Gedung 74,Tidak diketahui,6.89,219.48,True,1,0
+74,122,Gedung 75,Kanopi,7.59,47.26,True,1,0
+75,123,Gedung 76,Tidak diketahui,9.66,255.05,True,1,0
+76,124,ASN 4 Tower 7,Hunian,49.8,1060.87,True,1,0
+77,125,Gedung 78,Tidak diketahui,4.99,98.8,True,1,0
+78,126,ASN 4 Tower 8,Hunian,49.8,1060.9,True,1,0
+79,127,ASN 4 Tower 6,Hunian,49.88,1143.28,True,1,0
+80,128,ASN 4 Tower 2,Hunian,49.64,1060.86,True,1,0
+81,129,ASN 4 Tower 1,Hunian,50.19,1060.99,True,1,0
+82,130,ASN 4 Tower 3,Hunian,49.77,1061.17,True,1,0
+83,131,ASN 4 Tower 5,Hunian,49.72,1061.2,True,1,0
+84,132,ASN 4 Tower 4,Hunian,49.91,1060.61,True,1,0
+85,133,Gedung 86,Tidak diketahui,3.57,109.75,True,1,0
+86,134,Gedung 87,Tidak diketahui,6.8,12.8,True,1,0
+87,135,Gedung 88,Kanopi,12.15,38.98,True,1,0
+88,136,Gedung 89,Kanopi,11.73,38.94,True,1,0
+89,137,Gedung 90,Hunian,14.48,517.97,True,1,0
+90,138,Gedung 91,Kanopi,9.69,39.03,True,1,0
+91,139,Gedung 92,Hunian,14.28,517.87,True,1,0
+92,140,Gedung 93,Kanopi,10.59,38.98,True,1,0
+93,141,Gedung 94,Hunian,14.3,517.98,True,1,0
+94,142,Gedung 95,Kanopi,8.49,39.0,True,1,0
+95,143,Gedung 96,Kanopi,10.28,39.0,True,1,0
+96,144,Gedung 97,Hunian,14.29,517.93,True,1,0
+97,145,Gedung 98,Kanopi,5.53,17.88,True,1,0
+98,146,Gedung 99,Kanopi,6.8,17.91,True,1,0
+99,147,Gedung 100,Kanopi,4.78,17.91,True,1,0
+100,148,Gedung 101,Hunian,14.74,467.31,True,1,0
+101,149,Gedung 102,Tidak diketahui,4.67,100.72,True,1,0
+102,150,Gedung 103,Tidak diketahui,5.83,413.52,True,1,0
+103,151,ASN 2 Tower 8,Hunian,56.23,1067.79,True,1,0
+104,152,ASN 2 Tower 6,Hunian,59.08,1068.24,True,1,0
+105,153,ASN 2 Tower 5,Hunian,59.19,1068.22,True,1,0
+106,154,ASN 2 Tower 4,Hunian,59.7,1067.85,True,1,0
+107,155,ASN 2 Tower 1,Hunian,55.64,1067.9,True,1,0
+108,156,ASN 2 Tower 7,Hunian,56.33,1068.0,True,1,0
+109,157,ASN 2 Tower 2,Hunian,56.04,1068.0,True,1,0
+110,158,ASN 2 Tower 3,Hunian,55.71,1067.89,True,1,0
+111,159,Gedung 112,Kanopi,11.17,39.2,True,1,0
+112,160,Gedung 113,Kanopi,9.91,39.2,True,1,0
+113,161,Gedung 114,Kanopi,10.1,39.2,True,1,0
+114,162,Gedung 115,Kanopi,10.73,39.13,True,1,0
+115,163,Gedung 116,Kanopi,10.93,39.16,True,1,0
+116,164,Gedung 117,Kanopi,11.38,39.2,True,1,0
+117,165,Gedung 118,Kanopi,10.67,39.2,True,1,0
+118,166,Gedung 119,Kanopi,7.46,36.92,True,1,0
+119,167,Gedung 120,Tidak diketahui,5.41,64.62,True,1,0
+120,168,Gedung 121,Tidak diketahui,5.17,115.46,True,1,0
+121,169,Gedung 122,Tidak diketahui,7.02,109.53,True,1,0
+122,170,Gedung 123,Kanopi,7.85,413.61,True,1,0
+123,171,Gedung 124,Kanopi,9.67,27.07,True,1,0
+124,172,Gedung 125,Hunian,14.32,471.2,True,1,0
+125,173,Gedung 126,Tidak diketahui,6.56,8.45,True,1,0
+126,174,Gedung 127,Tidak diketahui,4.83,104.33,True,1,0
+127,175,Gedung 128,Kanopi,6.95,151.4,True,1,0
+128,176,Gedung 129,Kanopi,3.59,23.94,True,1,0
+129,177,Gedung 130,Kanopi,5.91,23.94,True,1,0
+130,178,Gedung 131,Kanopi,6.73,23.98,True,1,0
+131,179,Gedung 132,Kanopi,9.08,43.05,True,1,0
+132,180,Gedung 133,Tidak diketahui,4.1,74.95,True,1,0
+133,181,Gedung 134,Tidak diketahui,8.32,217.57,True,1,0
+134,182,Gedung 135,Kanopi,5.83,23.94,True,1,0
+135,183,Gedung 136,Tidak diketahui,5.78,114.93,True,1,0
+136,184,Gedung 137,Tidak diketahui,3.78,68.21,True,1,0
+137,185,Gedung 138,Tidak diketahui,5.43,63.94,True,1,0
+138,186,Gedung 139,Tidak diketahui,5.33,56.31,True,1,0
+139,187,Gedung 140,Tidak diketahui,5.18,105.32,True,1,0
+140,188,Gedung 141,Kanopi,7.03,172.7,True,1,0
+141,189,Gedung 142,Kanopi,9.61,343.46,True,1,0
+142,190,Gedung 143,Tidak diketahui,4.33,113.23,True,1,0
+143,191,Gedung 144,Hunian,13.93,495.22,True,1,0
+144,192,Gedung 145,Kanopi,10.16,34.35,True,1,0
+145,193,Gedung 146,Kanopi,5.92,34.34,True,1,0
+146,194,Gedung 147,Kanopi,8.42,27.54,True,1,0
+147,195,Gedung 148,Kanopi,8.45,27.55,True,1,0
+148,196,Gedung 149,Kanopi,8.97,27.53,True,1,0
+149,197,Gedung 150,Kanopi,9.04,27.51,True,1,0
+150,198,Gedung 151,Tidak diketahui,11.34,387.44,True,1,0
+151,199,Gedung 152,Tidak diketahui,18.21,1760.76,True,1,0
+152,200,Gedung 153,Tidak diketahui,5.35,480.63,True,1,0
+153,201,Gedung 154,Tidak diketahui,12.97,1438.07,True,1,0
+154,202,Gedung 155,Tidak diketahui,27.38,1988.45,True,1,0
+155,203,Gedung 156,Tidak diketahui,6.89,7442.69,True,1,0
+156,204,Gedung 157,Tidak diketahui,4.76,299.64,True,1,0
+157,205,Gedung 158,Fasilitas umum,45.31,5565.73,True,1,0
+158,206,Gedung 159,Fasilitas umum,19.38,1466.54,True,1,0
+159,207,Pasar Segar Nusantara,marketplace,19.23,1722.68,True,1,0
+160,208,Alfamart Nusantara,commercial,6.68,285.68,True,1,0
+161,209,Gedung SD,Fasilitas umum,28.53,2142.48,True,1,0
+162,210,Gedung SMP,Fasilitas umum,24.75,1783.94,True,1,0
+163,211,Gedung 164,Tidak diketahui,5.5,126.32,True,1,0
+164,212,Gedung 165,Tidak diketahui,5.8,172.12,True,1,0
+165,213,Gedung 166,Tidak diketahui,9.87,49.47,True,1,0
+166,214,Gedung 167,Tidak diketahui,8.2,174.88,True,1,0
+167,215,Gedung 168,Hunian,14.04,495.06,True,1,0
+168,216,Gedung 169,Tidak diketahui,5.57,33.64,True,1,0
+169,217,Gedung 170,parking,15.65,7800.04,True,1,0
+170,218,Gedung 171,Fasilitas umum,16.46,3323.99,True,1,0
+171,219,Gedung 172,Fasilitas umum,16.53,2600.99,True,1,0
+172,220,Tower B,Hunian,49.72,1024.48,True,1,0
+173,221,Tower C,Hunian,48.97,1024.29,True,1,0
+174,222,Tower D,Hunian,49.48,1024.32,True,1,0
+175,223,Tower E,Hunian,49.0,1024.3,True,1,0
+176,224,Tower A,Hunian,49.67,1024.07,True,1,0
+177,225,Gedung 178,Tidak diketahui,5.23,233.7,True,1,0
+178,226,Gedung 179,Tidak diketahui,6.39,118.44,True,1,0
+179,227,Gedung 180,Tidak diketahui,3.57,79.36,True,1,0
+180,228,Beranda Nusantara,Tidak diketahui,10.88,1043.44,True,1,0
+181,229,Gedung 182,parking,6.95,5744.92,True,1,0
+182,230,Gedung 183,Tidak diketahui,7.27,217.03,True,1,0
+183,231,Gedung 184,Tidak diketahui,6.8,233.57,True,1,0
+184,232,Gedung 185,Tidak diketahui,5.51,97.86,True,1,0
+185,233,Gedung 186,Tidak diketahui,8.17,289.2,True,1,0
+186,234,Gedung 187,Tidak diketahui,5.41,220.58,True,1,0
+187,235,Gedung 188,Tidak diketahui,5.73,183.38,True,1,0
+188,236,Gedung 189,Tidak diketahui,4.47,32.77,True,1,0
+189,237,Gedung 190,Tidak diketahui,5.75,175.17,True,1,0
+190,238,Gedung 191,Tidak diketahui,5.45,880.65,True,1,0
+191,239,Gedung 192,Tidak diketahui,8.04,14.52,True,1,0
+192,240,Gedung 193,Tidak diketahui,8.54,16.41,True,1,0
+193,241,Gedung 194,Tidak diketahui,4.45,229.85,True,1,0
+194,242,Gedung 195,Tidak diketahui,3.8,13.15,True,1,0
+195,243,Gedung 196,Peribadatan,19.39,823.24,True,1,0
+196,244,Gedung SMA,Tidak diketahui,20.18,1278.0,True,1,0
+197,245,Gedung 198,Tidak diketahui,5.11,5402.41,True,1,0
+198,246,Masjid Negara,Peribadatan,42.0,16435.42,True,1,0
+199,247,Gedung 200,Tidak diketahui,5.24,232.38,True,1,0
+200,248,Gedung 201,Tidak diketahui,4.54,23.1,True,1,0
+201,249,Gedung 202,Tidak diketahui,4.01,27.23,True,1,0
+202,2,Gedung 203,Tidak diketahui,56.65,5388.59,True,1,0
+203,3,Gedung 204,Tidak diketahui,45.07,1632.0,True,1,0
+204,4,Gedung 205,Tidak diketahui,38.56,307.28,True,1,0
+205,5,Gedung 206,Tidak diketahui,8.04,560.58,True,1,0
+206,6,Gedung 207,Tidak diketahui,30.12,405.54,True,1,0
+207,7,Gedung 208,Tidak diketahui,34.64,334.79,True,1,0
+208,8,Gedung 209,Tidak diketahui,39.67,415.38,True,1,0
+209,9,Gedung 210,Tidak diketahui,37.08,645.93,True,1,0
+210,10,Gedung 211,Tidak diketahui,24.71,1025.23,True,1,0
+211,11,Gedung 212,Tidak diketahui,39.6,2336.87,True,1,0
+212,12,Gedung 213,Tidak diketahui,38.25,953.72,True,1,0
+213,13,Gedung 214,Tidak diketahui,33.83,863.19,True,1,0
+214,14,Gedung 215,Tidak diketahui,38.16,730.21,True,1,0
+215,15,Gedung 216,Tidak diketahui,33.2,802.06,True,1,0
+216,16,Gedung 217,Tidak diketahui,34.26,701.23,True,1,0
+217,17,Gedung 218,Tidak diketahui,34.87,697.76,True,1,0
+218,18,Gedung 219,Tidak diketahui,36.32,775.43,True,1,0
+219,19,Gedung 220,Tidak diketahui,33.92,696.82,True,1,0
+220,20,Gedung 221,Tidak diketahui,36.24,1046.37,True,1,0
+221,21,Gedung 222,Tidak diketahui,36.57,1411.77,True,1,0
+222,22,Gedung 223,Tidak diketahui,33.31,1121.31,True,1,0
+223,23,Gedung 224,Tidak diketahui,36.73,1123.8,True,1,0
+224,24,Gedung 225,Tidak diketahui,38.42,683.39,True,1,0
+225,25,Gedung 226,Tidak diketahui,34.54,1912.47,True,1,0
+226,26,Gedung 227,Tidak diketahui,38.26,4966.27,True,1,0
+227,27,Gedung 228,Tidak diketahui,5.18,643.65,True,1,0
+228,28,Gedung 229,Tidak diketahui,5.28,189.94,True,1,0
+229,29,Gedung 230,Tidak diketahui,4.5,199.17,True,1,0
+230,30,Gedung 231,Tidak diketahui,11.25,163.6,True,1,0
+231,31,Gedung 232,Tidak diketahui,6.29,108.62,True,1,0
+232,32,Gedung 233,Tidak diketahui,14.42,724.31,True,1,0
+233,33,Gedung 234,Tidak diketahui,5.43,592.51,True,1,0
+234,34,Gedung 235,Tidak diketahui,5.1,681.92,True,1,0
+235,35,Gedung 236,Tidak diketahui,8.11,184.65,True,1,0
+236,36,Gedung 237,Tidak diketahui,5.66,453.9,True,1,0
+237,37,Gedung 238,Tidak diketahui,6.62,447.09,True,1,0
+238,38,Gedung 239,Tidak diketahui,59.64,1695.88,True,1,0
+239,39,Gedung 240,Tidak diketahui,32.14,4406.92,True,1,0
+240,40,Gedung 241,Tidak diketahui,31.45,4281.68,True,1,0
+241,41,Gedung 242,Tidak diketahui,13.51,261.96,True,1,0
+242,42,Gedung 243,Tidak diketahui,15.4,318.03,True,1,0
+243,43,Gedung 244,Tidak diketahui,13.46,261.78,True,1,0
+244,44,Gedung 245,Tidak diketahui,15.33,304.05,True,1,0
+245,45,Gedung 246,Tidak diketahui,13.59,253.88,True,1,0
+246,46,Gedung 247,Tidak diketahui,11.54,256.96,True,1,0
+247,47,Gedung 248,Tidak diketahui,11.74,697.67,True,1,0
+248,48,Gedung 249,Tidak diketahui,6.29,77.3,True,1,0
+249,300,Gereja Santo Fransiskus Xaverius,church,12.0,2945.7,True,1,0
